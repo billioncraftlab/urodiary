@@ -3,147 +3,215 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – UroDiary | BillionCraft Lab</title>
+  <title>Privacy Policy — UroDiary: Urine Tracker</title>
+  <meta
+    name="description"
+    content="Privacy Policy for UroDiary: Urine Tracker by BillionCraft Lab."
+  />
   <style>
     :root {
       --bg: #f8fafc;
-      --card: #ffffff;
+      --surface: #ffffff;
       --text: #0f172a;
       --muted: #475569;
-      --accent: #3b71de;
+      --primary: #1d4ed8;
       --border: #e2e8f0;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 24px 16px 48px;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
     }
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 24px;
-      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
-    }
-    .back-link {
-      display: inline-block;
-      margin-bottom: 16px;
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 14px;
-    }
-    .back-link:hover { text-decoration: underline; }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 28px;
-      line-height: 1.25;
-    }
-    .meta {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 24px;
-      padding-bottom: 16px;
+    header {
+      background: var(--surface);
       border-bottom: 1px solid var(--border);
+      padding: 18px 24px;
     }
-    h2 {
-      margin: 26px 0 8px;
-      font-size: 19px;
+    .nav-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+    }
+    nav a {
+      margin-left: 18px;
       color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
     }
-    p, li {
-      color: var(--muted);
-      font-size: 15px;
+    nav a:hover { color: var(--primary); }
+    main {
+      max-width: 860px;
+      margin: 32px auto 48px;
+      padding: 0 24px;
     }
-    ul {
-      padding-left: 20px;
-      margin: 8px 0 14px;
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
     }
-    li { margin-bottom: 6px; }
-    a { color: var(--accent); }
-    code {
-      background: #f1f5f9;
-      padding: 2px 6px;
-      border-radius: 5px;
-      font-size: 13px;
-      color: var(--text);
-    }
+    h1 { margin-top: 0; font-size: 1.85rem; line-height: 1.25; }
+    h2 { margin-top: 26px; font-size: 1.2rem; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--primary); }
   </style>
 </head>
 <body>
-  <div class="container">
-    <a class="back-link" href="https://billioncraftlab.github.io/urodiary/">← Back to UroDiary</a>
-    <h1>Privacy Policy</h1>
-    <div class="meta">
-      <strong>App:</strong> UroDiary: Urine Tracker  | 
-      <strong>Developer:</strong> BillionCraft Lab  | 
-      <strong>Effective Date:</strong> November 26, 2026
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="https://billioncraftlab.github.io/urodiary/">UroDiary: Urine Tracker</a>
+      <nav aria-label="Primary">
+        <a href="https://billioncraftlab.github.io/urodiary/">Home</a>
+        <a href="https://billioncraftlab.github.io/urodiary/privacy-policy.html">Privacy Policy</a>
+      </nav>
     </div>
+  </header>
 
-    <h2>1. Overview</h2>
-    <p>
-      BillionCraft Lab ("we", "our", or "us") built <strong>UroDiary: Urine Tracker</strong> as a personal hydration, fluid intake, and voiding habit tracking application. We respect your privacy and designed the app to work offline-first with user-controlled data storage and transparent privacy controls.
-    </p>
+  <main>
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        <strong>App:</strong> UroDiary: Urine Tracker &middot;
+        <strong>Developer:</strong> BillionCraft Lab &middot;
+        <strong>Effective Date:</strong> November 26, 2026
+      </p>
 
-    <h2>2. Information Stored Locally on Your Device</h2>
-    <p>
-      All fluid intake logs, voiding logs, timestamps, container presets, profile details, reminders, and app preferences you enter in UroDiary are stored locally on your Android device in encrypted local storage. We do not operate external backend servers that collect, view, or store your personal health or habit logs.
-    </p>
+      <h2>1. Overview</h2>
+      <p>
+        BillionCraft Lab (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) built
+        <strong>UroDiary: Urine Tracker</strong> as a personal hydration, fluid intake, and
+        voiding habit tracking application. We respect your privacy and designed the app to
+        work offline-first without requiring an account sign-up for core logging, backed by
+        user-controlled data storage and transparent privacy controls.
+      </p>
 
-    <h2>3. Anonymous Telemetry, Crash Reports, and Analytics</h2>
-    <p>
-      To improve app stability, diagnose technical issues, and understand general feature usage, UroDiary may collect anonymous diagnostic and usage information associated solely with a randomly generated, non-personally identifiable anonymous user ID (<code>anonymousUserId</code>). This anonymous identifier is never linked to your name, email address, Google account, or personal fluid/voiding logs.
-    </p>
-    <ul>
-      <li><strong>Analytics:</strong> Collects aggregated, non-personal app usage events and screen interaction metrics to help improve usability.</li>
-      <li><strong>Crash Report & Diagnostics:</strong> Collects anonymous crash logs, stack traces, device diagnostics, and other app performance data to identify and fix bugs.</li>
-      <li><strong>User Control:</strong> Both <strong>Analytics</strong> and <strong>Crash Report</strong> are enabled by default, and you can turn either option off at any time in the app under <strong>Settings > Privacy and Data</strong>.</li>
-    </ul>
+      <h2>2. Information Stored Locally on Your Device</h2>
+      <p>
+        All fluid intake logs, voiding logs, timestamps, container presets, profile details,
+        reminders, and app preferences you enter in UroDiary are stored locally on your Android
+        device in Hive local storage. We do not operate external backend servers that collect,
+        view, or store your personal health or habit logs.
+      </p>
 
-    <h2>4. Advertising and Personalized Ads</h2>
-    <p>
-      The free version of UroDiary displays advertisements (such as banner ads) provided by third-party advertising partners (such as Google AdMob). Users who purchase the optional one-time <strong>UroDiary Plus — Lifetime</strong> upgrade enjoy an ad-free experience.
-    </p>
-    <ul>
-      <li><strong>Personalized Ads Control:</strong> When ads are active, advertising SDKs may process device or advertising identifiers and ad interaction data in accordance with Google's advertising policies.</li>
-      <li><strong>User Choice:</strong> <strong>Personalized Ads</strong> is enabled by default, and you can disable personalized advertising at any time under <strong>Settings > Privacy and Data</strong> to switch to non-personalized ads (or upgrade to <strong>UroDiary Plus</strong> to remove ads completely).</li>
-    </ul>
+      <h2>3. Anonymous Telemetry, Crash Reports, and Analytics</h2>
+      <p>
+        To improve app stability, diagnose technical issues, and understand general feature
+        usage, UroDiary may collect anonymous diagnostic and usage information associated
+        solely with a randomly generated, non-personally identifiable anonymous user ID
+        (<code>anonymousUserId</code>). This anonymous identifier is never linked to your name,
+        email address, Google account, or personal fluid/voiding logs.
+      </p>
+      <ul>
+        <li>
+          <strong>Analytics:</strong> Collects aggregated, non-personal app usage events and
+          screen interaction metrics to help improve usability.
+        </li>
+        <li>
+          <strong>Crash Report &amp; Diagnostics:</strong> Collects anonymous crash logs, stack
+          traces, device diagnostics, and other app performance data to identify and fix bugs.
+        </li>
+        <li>
+          <strong>User Control:</strong> Both Analytics and Crash Report are enabled by default,
+          and you can turn either option off at any time in the app under
+          <strong>Settings &gt; Privacy and Data</strong>.
+        </li>
+      </ul>
 
-    <h2>5. Local Exports and File Sharing</h2>
-    <p>
-      If you choose to export your logs or generate backup files (such as CSV, PDF, or JSON/ZIP backup files) to save on your device or share with a healthcare provider or third party, those files are created and transmitted solely through your explicit action using your device's standard share or file picker tools. BillionCraft Lab never automatically uploads or accesses your exported files.
-    </p>
+      <h2>4. Advertising, Personalized Ads, and In-App Purchases</h2>
+      <p>
+        The free version of UroDiary displays advertisements (such as banner ads) provided by
+        third-party advertising partners (such as Google AdMob). Users who purchase the optional
+        one-time <strong>UroDiary Plus &mdash; Lifetime</strong> upgrade through Google Play
+        Billing enjoy an ad-free experience. BillionCraft Lab does not receive or store your
+        full payment card details.
+      </p>
+      <ul>
+        <li>
+          <strong>Personalized Ads Control:</strong> When ads are active, advertising SDKs may
+          process device or advertising identifiers and ad interaction data in accordance with
+          Google&apos;s advertising policies.
+        </li>
+        <li>
+          <strong>User Choice:</strong> Personalized Ads is enabled by default, and you can
+          disable personalized advertising at any time under
+          <strong>Settings &gt; Privacy and Data</strong> to switch to non-personalized ads
+          (or upgrade to <strong>UroDiary Plus &mdash; Lifetime</strong> to remove ads
+          completely).
+        </li>
+      </ul>
 
-    <h2>6. Optional Google Drive Backup</h2>
-    <p>
-      If you choose to sign in with your Google Account and use the optional <strong>Google Drive Backup</strong> feature, UroDiary accesses only the dedicated hidden application folder (<code>drive.appdata</code> scope) in your personal Google Drive to create, restore, or delete your backup file. We do not access any other files in your Google Drive, nor do we transfer or sell your backup data to third parties.
-    </p>
+      <h2>5. Local Exports and File Sharing</h2>
+      <p>
+        If you choose to export your logs or generate backup files (such as CSV, PDF, or
+        JSON/ZIP backup files) to save on your device or share with a healthcare provider or
+        third party, those files are created and transmitted solely through your explicit
+        action using your device&apos;s standard share or file picker tools. BillionCraft Lab
+        never automatically uploads or accesses your exported files.
+      </p>
 
-    <h2>7. Data Retention and Deletion</h2>
-    <p>
-      Your local diary entries and preferences remain on your device until you use <strong>Clear Data</strong> inside the app, clear the app's storage in Android settings, or uninstall UroDiary. If you created a Google Drive backup, you can permanently delete it at any time using the <strong>Delete Backup</strong> option inside the app or by revoking UroDiary's access in your Google Account security settings. For privacy inquiries, contact us at <a href="mailto:billioncraftlab.dev@gmail.com">billioncraftlab.dev@gmail.com</a>.
-    </p>
+      <h2>6. Optional Google Drive Backup</h2>
+      <p>
+        If you choose to sign in with your Google Account and use the optional Google Drive
+        Backup feature, UroDiary accesses only the dedicated hidden application folder
+        (<code>drive.appdata</code> scope) in your personal Google Drive to create, restore,
+        or delete your backup file. We do not access any other files in your Google Drive, nor
+        do we transfer or sell your backup data to third parties.
+      </p>
+      <p>
+        UroDiary&apos;s use and transfer of information received from Google APIs to any other
+        app adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements, and complies with the
+        <a href="https://developers.google.com/terms/" target="_blank" rel="noopener noreferrer">Google APIs Terms of Service</a>.
+      </p>
 
-    <h2>8. Children's Privacy</h2>
-    <p>
-      UroDiary is intended for general adult audiences (18 and over) and is not directed at children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.
-    </p>
+      <h2>7. Data Retention and Deletion</h2>
+      <p>
+        Your local diary entries and preferences remain on your device until you use
+        <strong>Clear Data</strong> inside the app, clear the app&apos;s storage in Android
+        settings, or uninstall UroDiary. If you created a Google Drive backup, you can
+        permanently delete it at any time using the <strong>Delete Backup</strong> option
+        inside the app or by revoking UroDiary&apos;s access in your Google Account security
+        settings. For privacy inquiries, contact us at
+        <a href="mailto:billioncraftlab.dev@gmail.com">billioncraftlab.dev@gmail.com</a>.
+      </p>
 
-    <h2>9. Changes to This Privacy Policy</h2>
-    <p>
-      We may update this Privacy Policy from time to time to reflect app updates, new features, or legal requirements. Any changes will be posted on this page with an updated effective date.
-    </p>
+      <h2>8. Children&apos;s Privacy</h2>
+      <p>
+        UroDiary is intended for general adult audiences (18 and over) and is not directed at
+        children under the age of 13 (or the applicable age of digital consent in your
+        jurisdiction). We do not knowingly collect personal information from children.
+      </p>
 
-    <h2>10. Contact Us</h2>
-    <p>
-      If you have questions about this Privacy Policy, please contact <strong>BillionCraft Lab</strong> at <a href="mailto:billioncraftlab.dev@gmail.com">billioncraftlab.dev@gmail.com</a>.
-    </p>
-  </div>
+      <h2>9. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates, new
+        features, or legal requirements. Any changes will be posted on this page at
+        <a href="https://billioncraftlab.github.io/urodiary/privacy-policy.html">https://billioncraftlab.github.io/urodiary/privacy-policy.html</a>
+        with an updated effective date.
+      </p>
+
+      <h2>10. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy, please contact BillionCraft Lab at
+        <a href="mailto:billioncraftlab.dev@gmail.com">billioncraftlab.dev@gmail.com</a>.
+      </p>
+    </article>
+  </main>
 </body>
 </html>
